@@ -17,7 +17,7 @@ Your real Windows cursor shrinks when you click and bounces back with a smooth s
 **Windows 10/11 only. No installs needed.**
 
 ## Get it
-👉 [Get Click Squish on Payhip](https://payhip.com)
+👉 [Get Click Squish on Payhip]([https://payhip.com](https://payhip.com/b/mu9g7))
 
 *The app is unsigned, so Windows SmartScreen or some antivirus tools may show a warning.*
 
